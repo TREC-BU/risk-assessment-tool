@@ -127,6 +127,7 @@ Add these repository secrets (**Settings → Secrets and variables → Actions**
 | Secret | Value |
 | --- | --- |
 | `DEPLOY_HOST` | Server hostname or IP |
+| `DEPLOY_PORT` | SSH port |
 | `DEPLOY_USER` | SSH user that owns `~/risk-assessment-tool` and can run `docker` |
 | `DEPLOY_SSH_KEY` | Contents of `deploy_key` (the private key) |
 | `DEPLOY_KNOWN_HOSTS` | Contents of `known_hosts` |

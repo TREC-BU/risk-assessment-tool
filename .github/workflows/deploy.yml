@@ -38,5 +38,5 @@ jobs:
           chmod 600 ~/.ssh/id_ed25519
       - name: Pull and rebuild
         run: |
-          ssh "${{ secrets.DEPLOY_USER }}@${{ secrets.DEPLOY_HOST }}" \
+          ssh -p "${{ secrets.DEPLOY_PORT }}" "${{ secrets.DEPLOY_USER }}@${{ secrets.DEPLOY_HOST }}" \
             "cd risk-assessment-tool && git fetch origin main && git reset --hard origin/main && sh scripts/deploy.sh"
